@@ -1,0 +1,16 @@
+names:
+- Exudates
+- Microaneurysm
+- Neovasculation
+- Normal
+- hemorage
+nc: 5
+roboflow:
+  license: Private
+  project: my-first-project-prmfb
+  url: https://app.roboflow.com/suman-p1p4g/my-first-project-prmfb/3
+  version: 3
+  workspace: suman-p1p4g
+test: ../test/images
+train: ../train/images
+val: ../valid/images
